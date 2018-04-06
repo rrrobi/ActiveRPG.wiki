@@ -22,3 +22,6 @@ _Inside a dungeon_
 * 'Important' stats on screen (HP etc)
 * 'Auto Explore' button
 
+##### Cons
+1. For mobile devices Controls may be too cluttered
+2. May be to in detail/hard to learn for casual players
